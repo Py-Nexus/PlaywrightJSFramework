@@ -2,7 +2,7 @@ import {test} from '../fixtures/hooks-fixture';
 import {expect} from '@playwright/test';
 import loginData from '../data/login-module-data.json';
 
-
+test.describe('Login Page Test Cases', () => {
 test('[Login] Verify that user is able to login with valid credentials',{
     tag: ['@smoke']
 }, async({page, loginPage, gotoURL}) =>{
@@ -61,3 +61,4 @@ test('[Login] Verify that user is not able to login with invalid password',{
 
     
 })
+});
