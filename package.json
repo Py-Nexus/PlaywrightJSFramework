@@ -1,0 +1,54 @@
+{
+  "name": "playwrighttsframework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+
+    "test-dev-all": "cross-env ENVIRONMENT=dev npx playwright test",
+    "test-prod-all": "cross-env ENVIRONMENT=prod npx playwright test",
+
+    "test-dev-all-smoke": "cross-env ENVIRONMENT=dev npx playwright test --grep @smoke",
+    "test-prod-all-smoke": "cross-env ENVIRONMENT=prod npx playwright test --grep @smoke",
+
+    "test-dev-all-regression": "cross-env ENVIRONMENT=dev npx playwright test --grep @regression",
+    "test-prod-all-regression": "cross-env ENVIRONMENT=prod npx playwright test --grep @regression",
+
+    "test-dev-chrome": "cross-env ENVIRONMENT=dev npx playwright test --project=chromium",
+    "test-dev-chrome-headed": "cross-env ENVIRONMENT=dev npx playwright test --project=chromium --headed",
+    "test-dev-chrome-ui": "cross-env ENVIRONMENT=dev npx playwright test --project=chromium --ui",
+
+    "test-prod-chrome": "cross-env ENVIRONMENT=prod npx playwright test --project=chromium",
+    "test-prod-chrome-headed": "cross-env ENVIRONMENT=prod npx playwright test --project=chromium --headed",
+    "test-prod-chrome-ui": "cross-env ENVIRONMENT=prod npx playwright test --project=chromium --ui",
+
+    "test-dev-firefox": "cross-env ENVIRONMENT=dev npx playwright test --project=firefox",
+    "test-dev-firefox-headed": "cross-env ENVIRONMENT=dev npx playwright test --project=firefox --headed",
+    "test-dev-firefox-ui": "cross-env ENVIRONMENT=dev npx playwright test --project=firefox --ui",
+
+    "test-prod-firefox": "cross-env ENVIRONMENT=prod npx playwright test --project=firefox",
+    "test-prod-firefox-headed": "cross-env ENVIRONMENT=prod npx playwright test --project=firefox --headed",
+    "test-prod-firefox-ui": "cross-env ENVIRONMENT=prod npx playwright test --project=firefox --ui",
+
+    "test-dev-webkit": "cross-env ENVIRONMENT=dev npx playwright test  --project=webkit",
+    "test-dev-webkit-headed": "cross-env ENVIRONMENT=dev npx playwright test --project=webkit --headed",
+    "test-dev-webkit-ui": "cross-env ENVIRONMENT=dev npx playwright test --project=webkit --ui",
+
+    "test-prod-webkit": "cross-env ENVIRONMENT=prod npx playwright test --project=webkit",
+    "test-prod-webkit-headed": "cross-env ENVIRONMENT=prod npx playwright test --project=webkit --headed",
+    "test-prod-webkit-ui": "cross-env ENVIRONMENT=prod npx playwright test --project=webkit --ui"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.3.0"
+  },
+  "dependencies": {
+    "cross-env": "^10.0.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.2.1"
+  }
+}
